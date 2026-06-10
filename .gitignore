@@ -1,0 +1,20 @@
+# Environnement virtuel Python
+.venv/
+venv/
+
+# Fichiers Python compiles
+__pycache__/
+*.pyc
+
+# Notebooks : checkpoints
+.ipynb_checkpoints/
+
+# Systeme
+.DS_Store
+
+# Jupyter
+*.ipynb_checkpoints
+
+# Modeles entraines : trop volumineux pour GitHub (limite 100 Mo).
+# Ils se regenerent avec : .venv/bin/python src/evaluate_models.py
+models/*.pkl
